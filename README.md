@@ -1,16 +1,27 @@
-## Hi there 👋
+# Olá, eu sou Viviane Machado 👋
 
-<!--
-**vivianemachado9291/vivianemachado9291** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou formada em **Pedagogia**, atualmente estudante de **Análise e Desenvolvimento de Sistemas** e apaixonada por **Inteligência Artificial**. Ainda sem experiência profissional na área de tecnologia, mas sempre em busca de **aprendizado, inovação e crescimento** neste universo fascinante.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+- 🎂 33 anos  
+- 💡 Apaixonada por aprender coisas novas  
+- 🤖 Interessada em explorar soluções tecnológicas e IA  
+- 🚀 Buscando oportunidades para aplicar meus conhecimentos em projetos práticos  
+
+---
+
+## Projetos e Estudos
+- 📝 Desenvolvendo projetos acadêmicos em Análise e Desenvolvimento de Sistemas  
+- 💻 Estudando linguagens de programação como **Python, JavaScript, HTML e CSS**  
+- 🤖 Aprendendo sobre **Inteligência Artificial e tecnologias emergentes**  
+
+---
+
+## Contato
+- [LinkedIn](https://www.linkedin.com/in/viviane-machado-74548737a/)   
+
+---
+
+✨ **Agradeço a visita ao meu perfil! Vamos juntos explorar e inovar no mundo da tecnologia!** ✨
